@@ -13,6 +13,17 @@ window.FT_NEWS=[
     "text_it": "Sabato 7 novembre 2026, ore 21:30, al Vinile di Rosà (VI): amici e artisti, tra cui i Frigidaire Tango All Stars, ricordano Gianfranco attraverso la musica."
   },
   {
+    "date": "2026-11-29",
+    "kind": "Chart",
+    "title": "November top 7: the most played Frigidaire Tango tracks",
+    "text": "The November top 7, based on Deezer data (Spotify plays are not public):",
+    "url": "news-top7-november.html",
+    "url_it": "news-top7-novembre.html",
+    "kind_it": "Classifica",
+    "title_it": "Top 7 di novembre: i brani più ascoltati dei Frigidaire Tango",
+    "text_it": "La Top 7 di novembre con i dati di Deezer (gli ascolti Spotify non sono pubblici):"
+  },
+  {
     "date": "2026-10-22",
     "kind": "Chart",
     "title": "October top 7: the most played Frigidaire Tango tracks",

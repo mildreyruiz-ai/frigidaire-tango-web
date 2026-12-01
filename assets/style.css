@@ -828,3 +828,6 @@ main>.vnav{top:var(--vtop,50px)}
 .arch-th:hover::after,.arch-th:focus-visible::after{opacity:1}
 @media (hover:none){.arch-th::after{opacity:1}}
 @media (max-width:560px){.arch-th img{height:92px;max-width:150px}}
+
+.top7.t7-2 li{grid-template-columns:34px minmax(0,1fr) repeat(2,92px)}
+@media (max-width:720px){.top7.t7-2 li{grid-template-columns:28px repeat(2,minmax(0,1fr))}}
