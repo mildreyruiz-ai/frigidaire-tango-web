@@ -2729,5 +2729,206 @@ window.FT_NEWS=[
         "c_it": "Tutto Rock, maggio 2026"
       }
     ]
+  },
+  {
+    "date": "1993",
+    "kind": "Books",
+    "title": "Enciclopedia del Rock Italiano (Arcana, 1993)",
+    "text": "The entry on Frigidaire Tango dates the official birth to 1981 and the beginnings as Out Kids to 1977, and follows the band's change of name to Vindicators.",
+    "kind_it": "Libri",
+    "title_it": "Enciclopedia del Rock Italiano (Arcana, 1993)",
+    "text_it": "La voce dedicata ai Frigidaire Tango data la nascita ufficiale al 1981 e gli esordi come Out Kids al 1977, e segue il cambio di nome in Vindicators.",
+    "imgs": [
+      {
+        "n": "enc-rock-it-1993-cover",
+        "c": "Enciclopedia del Rock Italiano (Arcana, 1993) · cover",
+        "c_it": "Enciclopedia del Rock Italiano (Arcana, 1993) · copertina"
+      },
+      {
+        "n": "enc-rock-it-1993-p463",
+        "c": "Enciclopedia del Rock Italiano (Arcana, 1993) · p. 463",
+        "c_it": "Enciclopedia del Rock Italiano (Arcana, 1993) · p. 463"
+      }
+    ]
+  },
+  {
+    "date": "2010",
+    "kind": "Books",
+    "title": "Una gioventù piena di complessi, Riello e Stringa (2010)",
+    "text": "A chapter on Frigidaire Tango (1980, Bassano del Grappa) tells, in Carlo Casale's own words, how the band started after his return from London in 1977.",
+    "kind_it": "Libri",
+    "title_it": "Una gioventù piena di complessi, Riello e Stringa (2010)",
+    "text_it": "Un capitolo sui Frigidaire Tango (1980, Bassano del Grappa) racconta, con le parole di Carlo Casale, come nacque il gruppo dopo il suo ritorno da Londra nel 1977.",
+    "imgs": [
+      {
+        "n": "gioventu-complessi-2010-cover",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · cover",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · copertina"
+      },
+      {
+        "n": "gioventu-complessi-2010-p142",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 142",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 142"
+      },
+      {
+        "n": "gioventu-complessi-2010-p143",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 143",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 143"
+      },
+      {
+        "n": "gioventu-complessi-2010-p144",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 144",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 144"
+      },
+      {
+        "n": "gioventu-complessi-2010-p145",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 145",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 145"
+      },
+      {
+        "n": "gioventu-complessi-2010-p146",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 146",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 146"
+      },
+      {
+        "n": "gioventu-complessi-2010-p147",
+        "c": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 147",
+        "c_it": "Una gioventù piena di complessi, Riello e Stringa (2010) · p. 147"
+      }
+    ]
+  },
+  {
+    "date": "2013",
+    "kind": "Books",
+    "title": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013)",
+    "text": "Among the stories of Italian punk, Carlo Casale recalls the birth of the Outkids after his 1977 trip to London.",
+    "kind_it": "Libri",
+    "title_it": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013)",
+    "text_it": "Tra le storie del punk italiano, Carlo Casale ricorda la nascita degli Outkids dopo il viaggio a Londra del 1977.",
+    "imgs": [
+      {
+        "n": "stivale-marcio-2013-cover",
+        "c": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013) · cover",
+        "c_it": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013) · copertina"
+      },
+      {
+        "n": "stivale-marcio-2013-p287",
+        "c": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013) · p. 287",
+        "c_it": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013) · p. 287"
+      },
+      {
+        "n": "stivale-marcio-2013-p288",
+        "c": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013) · p. 288",
+        "c_it": "Lo stivale è marcio, Claudio Pescetelli (Rave Up Books, 2013) · p. 288"
+      }
+    ]
+  },
+  {
+    "date": "2013",
+    "kind": "Books",
+    "title": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013)",
+    "text": "Includes a review of The Cock (Young), judged a decidedly positive debut on vinyl for musicians of about twenty.",
+    "kind_it": "Libri",
+    "title_it": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013)",
+    "text_it": "Include la recensione di The Cock (Young), giudicato un esordio su vinile decisamente positivo per musicisti di circa vent'anni.",
+    "imgs": [
+      {
+        "n": "noi-luna-2013-cover",
+        "c": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013) · cover",
+        "c_it": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013) · copertina"
+      },
+      {
+        "n": "noi-luna-2013-p48",
+        "c": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013) · p. 48",
+        "c_it": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013) · p. 48"
+      },
+      {
+        "n": "noi-luna-2013-p72",
+        "c": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013) · p. 72",
+        "c_it": "Noi conquisteremo la luna, Federico Guglielmi (Rave Up Books, 2013) · p. 72"
+      }
+    ]
+  },
+  {
+    "date": "2021",
+    "kind": "Books",
+    "title": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021)",
+    "text": "The chapter «Dangerous Echo» tells the Bassano del Grappa scene starting from Frigidaire Tango and Vindicators, from the Outkids of 1977 onwards.",
+    "kind_it": "Libri",
+    "title_it": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021)",
+    "text_it": "Il capitolo «Dangerous Echo» racconta la scena di Bassano del Grappa a partire da Frigidaire Tango e Vindicators, dagli Outkids del 1977 in poi.",
+    "imgs": [
+      {
+        "n": "shock-antistatico-2021-cover",
+        "c": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · cover",
+        "c_it": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · copertina"
+      },
+      {
+        "n": "shock-antistatico-2021-p141",
+        "c": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 141",
+        "c_it": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 141"
+      },
+      {
+        "n": "shock-antistatico-2021-p142",
+        "c": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 142",
+        "c_it": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 142"
+      },
+      {
+        "n": "shock-antistatico-2021-p143",
+        "c": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 143",
+        "c_it": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 143"
+      },
+      {
+        "n": "shock-antistatico-2021-p144",
+        "c": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 144",
+        "c_it": "Shock antistatico, Stefano Gilardino (Goodfellas, 2021) · p. 144"
+      }
+    ]
+  },
+  {
+    "date": "2025",
+    "kind": "Books",
+    "title": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025)",
+    "text": "A profile with the original line-up and the story up to The Cock, called one of the milestones of Italian new wave.",
+    "kind_it": "Libri",
+    "title_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025)",
+    "text_it": "Una scheda con la formazione originaria e la storia fino a The Cock, definito una delle pietre miliari della new wave.",
+    "imgs": [
+      {
+        "n": "semplicemente-complessi-2025-cover",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · cover",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · copertina"
+      },
+      {
+        "n": "semplicemente-complessi-2025-p301",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 301",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 301"
+      },
+      {
+        "n": "semplicemente-complessi-2025-p302",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 302",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 302"
+      },
+      {
+        "n": "semplicemente-complessi-2025-p303",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 303",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 303"
+      },
+      {
+        "n": "semplicemente-complessi-2025-p304",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 304",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 304"
+      },
+      {
+        "n": "semplicemente-complessi-2025-p305",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 305",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 305"
+      },
+      {
+        "n": "semplicemente-complessi-2025-p306",
+        "c": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 306",
+        "c_it": "Semplicemente complessi, Adriano Mazzalovo (Antiga Edizioni, 2025) · p. 306"
+      }
+    ]
   }
 ];
